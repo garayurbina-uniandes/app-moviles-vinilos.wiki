@@ -13,7 +13,7 @@
 ___________________________________________
 
 
-### [Ambiente de Pruebas]()
+### [APK de pruebas]()
 
 ## Contexto
 
