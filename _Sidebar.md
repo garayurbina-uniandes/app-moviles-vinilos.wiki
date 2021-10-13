@@ -9,7 +9,7 @@
 
 ## Sprint 2
 
-- [HU03(Detalle_HU03)
+- [HU03](Detalle_HU03)
 - [HU04](Detalle_HU04)
 
 ## Sprint 3
