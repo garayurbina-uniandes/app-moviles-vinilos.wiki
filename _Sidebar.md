@@ -11,9 +11,10 @@
 
 - [HU03](Detalle_HU03)
 - [HU04](Detalle_HU04)
+- [HU05](Detalle_HU05)
 
 ## Sprint 3
 
-- [HU05](Detalle_HU05)
 - [HU06](Detalle_HU06)
 - [HU07](Detalle_HU07)
+- [HU08](Detalle_HU08)
