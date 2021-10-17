@@ -9,10 +9,17 @@
 - Color principal de la aplicación 
 
 ![Color primario y variantes]()
+
 ## Color Secundario
 - Color acent de la aplicación 
 
 ![Color secundario y variantes]()
+
+## Color Warning
+- Color de mensajes error o warnnings de la aplicación 
+
+![Color warning y variantes]()
+
 ## Color themes 
 Establece los Colores que contrastan y pueden usarse sobre los colores primario y secundario, por ejemplo en tipografías. También se define el color background, el cual se usa típicamente como fondo contenedor de superficies de elementos de diseño como cards, banners y pages
 
