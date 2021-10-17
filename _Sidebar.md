@@ -1,7 +1,7 @@
 ## [Inception](Inception)
 
 - [Backlog](Backlog)
-- [UX/UI](UX UI Desing Compilation)
+- [UX/UI Desing](https://github.com/garayurbina-uniandes/app-moviles-vinilos/wiki/UX-UI-Desing-Compilation)
 
 ## Sprint 1
 
