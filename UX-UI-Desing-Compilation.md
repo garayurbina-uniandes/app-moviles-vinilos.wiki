@@ -8,26 +8,27 @@
 ## Color Primario
 - Color principal de la aplicación 
 
-![Color primario y variantes]()
+![Color primario y variantes](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Branding/Primary.png)
 
 ## Color Secundario
 - Color acent de la aplicación 
 
-![Color secundario y variantes]()
+![Color secundario y variantes](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Branding/Secondary.png)
 
 ## Color Warning
 - Color de mensajes error o warnnings de la aplicación 
 
-![Color warning y variantes]()
+![Color warning y variantes](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Branding/Warning.png)
 
 ## Color themes 
 Establece los Colores que contrastan y pueden usarse sobre los colores primario y secundario, por ejemplo en tipografías. También se define el color background, el cual se usa típicamente como fondo contenedor de superficies de elementos de diseño como cards, banners y pages
 
-![Themes Colors]()
+![Themes Colors](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Branding/Themes.png)
+
 ## Accesibilidad
 Se establece la opacidad mínima de los colores que se deben usar en la tipografía sobre los colores primario y secundario , asi como sus respectivas variantes, para mantener la legibilidad de la aplicación.
 
-![ Accesibilidad fuente color]()
+![ Accesibilidad fuente color](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Branding/ACCESSIBILITY.png)
 ***
 ## Tipografía
 | Type font 	| Font family 	| Font style 	| Font size 	| Line heigth 	| Letter spacing 	| Font-weight    |
