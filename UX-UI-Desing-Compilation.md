@@ -26,7 +26,7 @@ Se establece la opacidad mínima de los colores que se deben usar en la tipograf
 | Type font 	| Font family 	| Font style 	| Font size 	| Line heigth 	| Letter spacing 	| Font-weight    |
 |:---------:	|:-----------:	|:----------:	|:---------:	|:-----------:	|:--------------:	|:--------------:|
 | Title         | Roboto        | normal     	| 20 px/sp     	| 24 px       	| 0.085 em            	|   Bold         |
-| Menu title	| Roboto  	| normal     	| 14 px      	| 16 px       	| 0.08 em               |   Regular      |
+| Menu title	| Roboto  	| normal     	| 14 px/sp     	| 16 px       	| 0.08 em               |   Regular      |
 | Important text| Roboto        | normal     	| 16 px/sp     	| 18 px      	| 0.015 em            	|   Regular      |   
 | Paragraph text| Roboto        | normal     	| 14 px/sp     	| 16 px       	| 0.08 em            	|   Regular      |
 | Secondary text| Roboto        | normal     	| 14 px/sp     	| 16 px       	| 0.04 em            	|   Light        |      
