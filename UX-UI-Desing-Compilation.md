@@ -25,19 +25,14 @@ Se establece la opacidad mínima de los colores que se deben usar en la tipograf
 ## Tipografía
 | Type font 	| Font family 	| Font style 	| Font size 	| Line heigth 	| Letter spacing 	| Font-weight    |
 |:---------:	|:-----------:	|:----------:	|:---------:	|:-----------:	|:--------------:	|:--------------:|
-| Display-4     | Bodoni Bk BT  | normal     	| 112 px      	| 112 px       	|-0.015 em            	|   normal       |
-| Display-3   	| Bodoni Bk BT  | normal     	| 56 px      	| 56 px       	|-0.05 em               |   normal       |
-| Display-2   	| Bodoni Bk BT  | normal     	| 45 px      	| 48 px       	| 0.0 em                |   normal       |
-| Display-1   	| Bodoni Bk BT  | normal     	| 34 px      	| 40 px       	| 0.0025em              |   normal       |
-| Headline    	| Montserrat  	| normal     	| 24 px      	| 32 px       	| 0.0 em                |   normal       |
-| Title       	| Montserrat  	| normal     	| 24 px      	| 32 px       	| 0.0 em                |   500          |
-| Subheading-2	| Montserrat  	| normal     	| 16 px      	| 28 px       	| 0.0015 em             |   normal       |
-| Subheading-1	| Montserrat  	| normal     	| 15 px      	| 24 px       	| 0.001 em              |   500          |
-| Body-2      	| Montserrat  	| normal     	| 14 px      	| 24 px       	| 0.0025 em             |   normal       |
-| Body-1      	| Montserrat  	| normal     	| 14 px      	| 20 px       	| 0.0025 em             |   500          |
-| Button 	| Montserrat  	| normal     	| 14 px      	| 14 px       	| 0.0125 em             |   500          |
-| Input        	| Montserrat  	| normal     	| 13 px      	| 1.12 %       	| 0.0125 em             |   300          |   
-| Caption      	| Montserrat  	| normal     	| 12 px      	| 20 px       	| 0.004 em              |   normal       |
+| Title         | Roboto        | normal     	| 20 px/sp     	| 24 px       	| 0.085 em            	|   Bold         |
+| Menu title	| Roboto  	| normal     	| 14 px      	| 16 px       	| 0.08 em               |   Regular      |
+| Important text| Roboto        | normal     	| 16 px/sp     	| 18 px      	| 0.015 em            	|   Regular      |   
+| Paragraph text| Roboto        | normal     	| 14 px/sp     	| 16 px       	| 0.08 em            	|   Regular      |
+| Secondary text| Roboto        | normal     	| 14 px/sp     	| 16 px       	| 0.04 em            	|   Light        |      
+| Button 	| Roboto        | normal     	| 14 px/sp     	| 16 px       	| 0.125 em            	|   Medium       |
+| Input        	| Roboto        | normal     	| 16 px/sp     	| 16 px       	| 0.08 em            	|   Regular      |   
+| Error, Warning| Roboto        | normal     	| 12 px/sp     	| 12 px       	| 0.04 em            	|   Regular      |
 
 ![Font Type]()
 ***
