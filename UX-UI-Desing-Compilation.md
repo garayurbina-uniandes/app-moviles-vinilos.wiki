@@ -1,8 +1,7 @@
 # Branding
 ***
 ## Isologo
-![Isologo Black]()
-![Isologo white]()
+![Isologo & variantes](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Branding/Isologo%20y%20variantes.png)
 ***
 # Colores
 ## Color Primario
@@ -42,7 +41,7 @@ Se establece la opacidad mínima de los colores que se deben usar en la tipograf
 | Input        	| Roboto        | normal     	| 16 px/sp     	| 16 px       	| 0.08 em            	|   Regular      |   
 | Error, Warning| Roboto        | normal     	| 12 px/sp     	| 12 px       	| 0.04 em            	|   Regular      |
 
-![Font Type]()
+![Font Type](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Branding/TYPE%20FONT.png)
 ***
 ## Estilo Botones
 ![Estilo Botonest]()
