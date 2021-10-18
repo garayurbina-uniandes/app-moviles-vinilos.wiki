@@ -45,5 +45,4 @@ Se establece la opacidad mínima de los colores que se deben usar en la tipograf
 ***
 # UX/UI
 * Wireframe 
-
-[Wireframe](https://www.figma.com/file/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=14%3A32)
+  [Wireframe](https://www.figma.com/file/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=14%3A32)
