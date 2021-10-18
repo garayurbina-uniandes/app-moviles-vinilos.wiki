@@ -43,9 +43,6 @@ Se establece la opacidad mínima de los colores que se deben usar en la tipograf
 
 ![Font Type](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Branding/TYPE%20FONT.png)
 ***
-## Estilo Botones
-![Estilo Botonest]()
 # UX/UI
-* Mockup Demo
-[ux /ui demo]()
-* [Interfaces]()
+* Wireframe 
+[Wireframe](https://www.figma.com/file/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=14%3A32)
