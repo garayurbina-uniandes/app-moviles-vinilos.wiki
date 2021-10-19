@@ -1,7 +1,7 @@
 ## [Inception](Inception)
 
 - [Backlog](Backlog)
-- [UX/UI Desing](UX-UI-Desing-Compilation)
+- [UX/UI Desing](UX_UI_Desing_Compilation)
 
 ## Sprint 1
 
