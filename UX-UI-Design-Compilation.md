@@ -45,3 +45,5 @@ Se establece la opacidad mínima de los colores que se deben usar en la tipograf
 ***
 # UX/UI Links
 * [Wireframe](https://www.figma.com/file/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=14%3A32)
+* [Prototipo](https://www.figma.com/file/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=14%3A32https://www.figma.com/proto/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=115%3A1348&scaling=scale-down&page-id=45%3A302&starting-point-node-id=51%3A411&show-proto-sidebar=1)
+
