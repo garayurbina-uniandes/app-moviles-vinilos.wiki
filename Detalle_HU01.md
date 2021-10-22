@@ -13,4 +13,7 @@ Como usuario visitante quiero navegar el catálogo de los álbumes para escoger 
 | [Pruebas Unitarias](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/1)| Enrique | 2 horas | 
 
 ## Mockups
+![muck_HU01_0](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU01_0.png)
+![muck_HU01_1](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU01_1.png)
+![muck_HU01_2](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU01_2.png)
 
