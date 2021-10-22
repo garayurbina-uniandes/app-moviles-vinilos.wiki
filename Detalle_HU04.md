@@ -12,4 +12,3 @@ Como usuario visitante quiero ver el detalle de un artista para ampliar la infor
 | [Crear View detalle de artista](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/22)| Claudia | 4 horas | 
 | [Pruebas Unitarias](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/23)| Claudia | 2 horas | 
 
-## Prototipos
