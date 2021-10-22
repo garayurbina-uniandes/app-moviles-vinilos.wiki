@@ -13,4 +13,3 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 | [Crear View listado de coleccionista](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/29)| Claudia | 3 horas | 
 | [Pruebas Unitarias](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/30)| Claudia | 2 horas | 
 
-## Prototipos
