@@ -14,4 +14,3 @@ Como usuario visitante quiero ver el detalle de un álbum para ampliar la inform
 | [Crear View detalle de álbum](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/11)| Cristian | 2 horas | 
 | [Pruebas Unitarias](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/12)| Cristian | 2 horas | 
 
-## Prototipos
