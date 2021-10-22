@@ -1,5 +1,5 @@
 ### Identificador
-* HUO1 
+* HU01 
 ### Nombre
 * Consultar catalogó de álbumes 
 ### Descripción
