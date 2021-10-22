@@ -13,4 +13,3 @@ Como usuario visitante quiero ver el listado de artistas para escoger los que m√
 | [Crear View listado de artista](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/17)| Christian | 3 horas | 
 | [Pruebas Unitarias](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/18)| Christian | 2 horas | 
 
-## Prototipos
