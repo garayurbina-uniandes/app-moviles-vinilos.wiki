@@ -1,6 +1,16 @@
 ## Consultar catálogo de álbumes
 
-Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan
+
+| Identificador           	| HUO1                          	|
+|-------------------------	|-------------------------------	|
+| Nombre                  	| Consultar catalogó de álbumes 	|
+| Descripción             	| Como usuario visitante de la app Vinyls quiero navegar el catálogo de los álbumes para escoger los que más me interesan. Esta HU es necesaria pues hace parte fundamental de la funcionalidad de la aplicación.                              	|
+| Criterios de aceptación 	| Desde el menú de inicio ingresar al catalogo de álbumes       |
+|                         	| Por defecto se listan los álbumes asociados al coleccionista 1|
+|                         	| Cada ítem del listado álbumes esta compuesto por: el nombre del album, la caratula del album y el artista de album|
+|                         	| Se puede hacer scroll down para mostrar los álbumes listados que exceden el viewport                              	|
+|                         	|                               	|
+|                         	|                               	|
 
 ## Tareas Asociadas
 
