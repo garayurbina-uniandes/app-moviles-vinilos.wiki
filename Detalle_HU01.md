@@ -7,7 +7,7 @@
 ### Criterios de aceptación
 * Desde el menú de inicio ingresar al catalogo de álbumes
 * Por defecto se listan los álbumes asociados al coleccionista 1
-* Cada ítem del listado álbumes esta compuesto por: el nombre del album, la caratula del album y el artista de album
+* Cada ítem del listado álbumes esta compuesto por: el nombre del album, la caratula del album y el artista del album
 * Se puede hacer scroll down para mostrar los álbumes listados que exceden el viewport
 ***
 ## Tareas Asociadas
