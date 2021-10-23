@@ -2,7 +2,7 @@
 
 - [Backlog](Backlog)
 - [UX/UI Desing](UX-UI-Design-Compilation)
-- [Franja Horaria y Acuerdos de equipo] (Inception)
+- [Franja Horaria y Acuerdos de equipo](Inception)
 
 ## Sprint 1
 
