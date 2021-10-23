@@ -3,9 +3,15 @@
 
 Usted ha sido contratado por la empresa The Software Design Company (TSDC) para crear la versión para dispositivos móviles de la aplicación Vinilos. Queremos aprovechar su experiencia previa en desarrollo de aplicaciones. En esa medida, para la versión móvil se usará una API REST que está previamente desarrollada y es muy similar a la API que estamos usando en la versión web de Vinilos. El reto principal con la versión móvil de Vinilos es replicar la funcionalidad existente, teniendo en cuenta las restricciones de diseño que imponen los dispositivos móviles a nivel de hardware, políticas del sistema operativo Android y su modelo de programación.
 
-## Estimación
+## Estimación y planeación del Backlog
 
-Para la estimación de las historias de usuario se realizó un planning poker donde se utilizó como HU base la Historia de usuario 1, Consultar catálogo de álbumes con un peso de 5 puntos de historia. En este planning poker se estimaron las 8 historias de usuario
+Para la estimación de las historias de usuario HU se realizó un planning poker donde se utilizó como HU base la Historia de usuario 1, Consultar catálogo de álbumes con un peso de 5 puntos de historia PHU. En este planning poker se estimaron las 8 historias de usuario.
+
+Debido a que todos los miembros del equipo carecen de experiencia de desarrollo en Kotlin, se decidió iniciar el primer Sprint con 2 HU de 5 PHU, para tener en cuenta la curva de aprendizaje y realizar pair programming entre los miembros del equipo.
+
+Para el segundo Sprint, se tienen proyectadas 3 HU de 5 PHU, teniendo en cuenta que el equipo tendrá más conocimientos para abordar esta carga extra.
+
+Finalmente, se dejaron las historias más complejas para el tercer Sprint en donde se desarrollarán 2 HU de 7 PHU y 1 HU de 5 PHU
 
 ## Backlog
 
