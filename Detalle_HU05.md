@@ -1,5 +1,5 @@
 ### Identificador
-* HU01 
+* HU05 
 ### Nombre
 * Consultar listado de coleccionistas
 ### Descripción
