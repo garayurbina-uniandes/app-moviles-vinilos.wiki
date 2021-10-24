@@ -24,7 +24,7 @@
 ## Mockups
 ![muck_HU03_0](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU03_0.png)
 ![muck_HU03_1](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU03_1.png)
-![muck_HU03_2](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU02_2.png)
+![muck_HU03_2](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU03_2.png)
 
 ## Prototipo
 [prototipo](https://www.figma.com/proto/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=115%3A1118&scaling=scale-down&page-id=45%3A302&starting-point-node-id=115%3A1335&show-proto-sidebar=1)
