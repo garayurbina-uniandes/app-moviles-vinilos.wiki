@@ -5,7 +5,8 @@
 ### Descripción
 * Como usuario visitante de la app Vinyls quiero agregar un nuevo álbum al listado. Esta HU es necesaria pues hace parte fundamental de la funcionalidad de la aplicación.
 ### Criterios de aceptación
-* En la lista de álbumes puedo hacer click sobre el botón flotante add album
+* En la lista de álbumes puedo hacer click sobre el botón superior de opciones 
+* En el menú de opciones selecciono agregar cancion 
 * Se abre una ventana para crear el album
 * Se ven los campos para llenar: El nombre del album, fecha, genero, discografía, y descripción (si tiene) 
 * todos los campos son obligatorios (excepto el campo de descripción)
@@ -27,12 +28,12 @@
 | [Pruebas Unitarias](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/42)| Claudia | 2 horas | 
 
 ## Mockups
-![muck_HU07_0](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_0.png)
-![muck_HU07_1](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_1.png)
-![muck_HU07_2](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_2.png)
-![muck_HU07_3](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_3.png)
-![muck_HU07_4](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_4.png)
-![muck_HU07_5](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_5.png)
-![muck_HU07_6](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_6.png)
+![muck_HU08_0](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU08_0.png)
+![muck_HU08_1](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU08_1.png)
+![muck_HU08_2](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU08_2.png)
+![muck_HU08_3](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU08_3.png)
+![muck_HU08_4](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU08_4.png)
+![muck_HU08_5](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU08_5.png)
+![muck_HU08_6](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU08_6.png)
 ## Prototipo
-[prototipo](https://www.figma.com/proto/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=140%3A1604&scaling=contain&page-id=45%3A302&starting-point-node-id=51%3A411&show-proto-sidebar=1)
+[prototipo](https://www.figma.com/proto/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=115%3A616&scaling=scale-down&page-id=45%3A302&starting-point-node-id=115%3A616&show-proto-sidebar=1)
