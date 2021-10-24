@@ -5,8 +5,7 @@
 ### Descripción
 * Como usuario visitante de la app Vinyls quiero agregar un nuevo álbum al listado. Esta HU es necesaria pues hace parte fundamental de la funcionalidad de la aplicación.
 ### Criterios de aceptación
-* En la lista de álbumes puedo hacer click sobre el botón superior de opciones 
-* En el menú de opciones selecciono agregar cancion 
+* En la lista de álbumes puedo hacer click sobre el botón flotante add album
 * Se abre una ventana para crear el album
 * Se ven los campos para llenar: El nombre del album, fecha, genero, discografía, y descripción (si tiene) 
 * todos los campos son obligatorios (excepto el campo de descripción)
@@ -36,4 +35,4 @@
 ![muck_HU07_5](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_5.png)
 ![muck_HU07_6](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Mockups/HU07_6.png)
 ## Prototipo
-[prototipo](https://www.figma.com/proto/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=115%3A616&scaling=scale-down&page-id=45%3A302&starting-point-node-id=115%3A616&show-proto-sidebar=1)
+[prototipo](https://www.figma.com/proto/ClPZsHKzSJ5E6wGTHGcoEQ/VINYLS?node-id=140%3A1604&scaling=contain&page-id=45%3A302&starting-point-node-id=51%3A411&show-proto-sidebar=1)
