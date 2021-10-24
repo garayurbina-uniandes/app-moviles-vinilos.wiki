@@ -6,7 +6,7 @@
 * Como usuario visitante de la app Vinyls quiero ver el detalle de un coleccionista para conocer sus gustos musicales. Esta HU es necesaria pues hace parte fundamental de la funcionalidad de la aplicación.
 ### Criterios de aceptación
 * De la lista de coleccionistas puedo hacer click sobre el  que quiero ver en detalle (2 coleccionistas)
-* Al seleccionar el coleccionista se me muestra su detalle 
+* Al seleccionar el coleccionista se muestra su detalle 
 * Se lista: El nombre del coleccionista, fecha 
 * Se ve la caratula del coleccionista
 ***
