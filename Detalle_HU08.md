@@ -3,16 +3,15 @@
 ### Nombre
 * Asociar tracks con un álbum
 ### Descripción
-* Como coleccionista visitante de la app Vinyls agregar tracks a un álbum para actualizar el catálogo. Esta HU es necesaria pues hace parte fundamental de la funcionalidad de la aplicación.
+* Como coleccionista visitante de la app Vinyls quiero agregar tracks a un álbum para actualizar el catálogo. Esta HU es necesaria pues hace parte fundamental de la funcionalidad de la aplicación.
 ### Criterios de aceptación
-* En el detalle de album puedo hacer sobre el botón superior de opciones 
-* Se abre una ventana para crear el album
-* Se ven los campos para llenar: El nombre del album, fecha, genero, discografía, y descripción (si tiene) 
-* todos los campos son obligatorios (excepto el campo de descripción)
-* Si un campo es invalido o falta por llenar , se muestra un mensaje de error, ayuda en el label correspondiente 
-* Se puede hacer scroll down para mostrar los label que exceden el viewport
-* Una vez completo los campos se puede validar la creación del album
-* El nuevo album se lista en la lista de álbumes 
+* En el detalle de album puedo hacer click sobre el botón superior de opciones, se despliega un menú de opciones
+* Puedo seleccionar la opción agregar cancion 
+* Se listan las canciones disponibles para asociar al album
+* Puedo seleccionar las opciones que desee asociar al album 
+* En cualquier momento puedo cancelar la acción 
+* Seleccionadas las canciones puedo validar su asociación
+* Al validar la asociación se listan las canciones seleccionadas en el detalle de la cancion  
 ***
 
 Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo
