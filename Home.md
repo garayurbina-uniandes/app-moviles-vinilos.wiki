@@ -10,7 +10,3 @@
 | José Luis Garay Urbina  | j.garay@uniandes.edu.co  |
 | Wilder Enrique Gamba Cardenas  | we.gamba125@uniandes.edu.co  |
 
-___________________________________________
-
-
-### [APK de pruebas]()
