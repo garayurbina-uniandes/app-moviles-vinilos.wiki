@@ -3,7 +3,7 @@
 ### Evidencia de la reunión de equipo
 
 * Semana 3: [Acta semana 3](https://uniandes-my.sharepoint.com/:b:/g/personal/cx_diaz_uniandes_edu_co/EebzJbTemNlOueau5lmd1fYBaLULONcwUYx5stRb3JPvyg?e=qGzsrS)
-* Semana 4: 
+* Semana 4: [Meet semana 4](https://uniandes-my.sharepoint.com/:v:/r/personal/j_garay_uniandes_edu_co/Documents/Grabaciones/Reuni%C3%B3n%20con%20Jose%20Luis%20Garay%20Urbina-20211101_192809-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=t4hHJW)
 
 ### Retrospectiva
 
