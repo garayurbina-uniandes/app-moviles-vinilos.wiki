@@ -9,7 +9,7 @@
 - [Retrospectiva](Retrostectiva_inception)
 - [HU01](Detalle_HU01)
 - [HU02](Detalle_HU02)
-- [Entrega_Sprint_1](Entrega_del_sprint_1)
+- [Entrega Sprint 1](Entrega_del_sprint_1)
 
 ## Sprint 2
 
