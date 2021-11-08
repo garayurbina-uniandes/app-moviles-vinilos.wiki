@@ -17,5 +17,8 @@
 
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_manzo973_uniandes_edu_co/ES7wHmeJxjVLoEJxsSXPPeoBGSQ19pJAPh6faAqRnN0z_w?e=w0yq1F)
 
+### Resultado de pruebas
+[Reporte Pruebas](https://github.com/garayurbina-uniandes/app-moviles-vinilos/wiki/Resultado-pruebas-Sprint-1)
+
 
 
