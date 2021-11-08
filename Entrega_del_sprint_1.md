@@ -20,5 +20,5 @@
 ### Resultado de pruebas
 [Reporte Pruebas](https://github.com/garayurbina-uniandes/app-moviles-vinilos/wiki/Resultado-pruebas-Sprint-1)
 
-
+## APK[APK Sprint1](https://drive.google.com/file/d/1OnJvQzUGzus6CuldS4njERyhxbo2Z89-/view?usp=sharing)
 
