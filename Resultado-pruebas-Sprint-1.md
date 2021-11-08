@@ -19,4 +19,4 @@
 ## Reporte Issues
 | HU                      	|Descripción                                  | id Issue   |
 |------------------------------	|---------------------------------------------|------------|
-| [HU02](Detalle_HU02)	        |                                             | [BUG_S1_HU02_display_date #51](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/51#issue-1046988370)       |
+| [HU02](Detalle_HU02)	        | Formato fecha incorrecto Detalle album      | [BUG_S1_HU02_display_date #51](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/51#issue-1046988370)       |
