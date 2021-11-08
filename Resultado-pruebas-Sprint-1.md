@@ -20,3 +20,4 @@
 | HU                      	|Descripción                                  | id Issue   |
 |------------------------------	|---------------------------------------------|------------|
 | [HU02](Detalle_HU02)	        | Formato fecha incorrecto Detalle album      | [BUG_S1_HU02_display_date #51](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/51#issue-1046988370)       |
+| [HU02](Detalle_HU02)	        | Botón back en navegación no sirve      |[BUG_S1_HU02_back_view #52](https://github.com/garayurbina-uniandes/app-moviles-vinilos/issues/52#issue-1047009190)       |
