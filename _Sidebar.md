@@ -16,6 +16,7 @@
 - [HU03](Detalle_HU03)
 - [HU04](Detalle_HU04)
 - [HU05](Detalle_HU05)
+- [Entrega Sprint 2](Entrega-sprint-2)
 
 ## Sprint 3
 
