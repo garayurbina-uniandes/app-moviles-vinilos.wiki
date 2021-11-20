@@ -1,7 +1,11 @@
 ## Weeklyst
 
-* Semana 5
+* [Semana 5](https://uniandes-my.sharepoint.com/:v:/r/personal/j_garay_uniandes_edu_co/Documents/Grabaciones/Reuni%C3%B3n%20con%20Jose%20Luis%20Garay%20Urbina-20211108_194037-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=XCLKNA)
 * [Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/cx_diaz_uniandes_edu_co/ERXLWbtsxh1BoaDSZbvLolYBZgENNbd658ukpZRLC-3t7g?e=lybZ3i)
+
+## Retrospectiva
+
+* [Retrospectiva 2](https://miro.com/app/board/o9J_lkob07E=/?invite_link_id=224580222687)
 
 ## Diseño de arquitectura
 
