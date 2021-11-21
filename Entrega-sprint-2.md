@@ -9,11 +9,11 @@
 
 ## Diseño de arquitectura
 
-[Diseño de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/cx_diaz_uniandes_edu_co/EfuuAKtVI21PsjUqN5MKAEgBaoMK-33IuWCJPqaAQLpP_w?e=at42Mh)
+* [Diseño de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/cx_diaz_uniandes_edu_co/EfuuAKtVI21PsjUqN5MKAEgBaoMK-33IuWCJPqaAQLpP_w?e=at42Mh)
 
 ## Estrategia de pruebas
 
-[Estrategia de pruebas Sprint 2](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_manzo973_uniandes_edu_co/Ef7WgMe6orRJmkJkCI5EBrIBLPw9F4dBJqyi9oUJvpsLhA)
+* [Estrategia de pruebas Sprint 2](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_manzo973_uniandes_edu_co/Ef7WgMe6orRJmkJkCI5EBrIBLPw9F4dBJqyi9oUJvpsLhA)
 
 ## Calculo de velocidad
 
