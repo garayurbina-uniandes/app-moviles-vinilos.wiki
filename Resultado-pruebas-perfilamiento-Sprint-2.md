@@ -4,6 +4,7 @@
 ## Huawei Y9
 ### Sin optimizar
 ### Con optimización 
+* [Video prueba Huawei otimizado Sp2](https://youtu.be/Q-irZu4HcrY)
 ## Galaxy A51
 ### Sin optimizar
 ### Con optimización 
