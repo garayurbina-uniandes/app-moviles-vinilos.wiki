@@ -14,7 +14,7 @@
 ## Estrategia de pruebas
 
 * [Estrategia de pruebas Sprint 2](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_manzo973_uniandes_edu_co/Ef7WgMe6orRJmkJkCI5EBrIBLPw9F4dBJqyi9oUJvpsLhA)
-* [Pruebas de perfilamiento]()
+* [Pruebas de perfilamiento](https://github.com/garayurbina-uniandes/app-moviles-vinilos/wiki/Resultado-pruebas-perfilamiento-Sprint-2)
 ## Calculo de velocidad
 
 Para el cálculo de velocidad se tomó el tiempo que nos demoramos desarrollando la primera HU que requería 5 PHU la cuál nos costó alrededor de 12 horas, con esta HU pudimos tener la base para calcular la velocidad del equipo y según la ecuación nuestra velocidad es de 10 PHU por sprint, el cálculo de velocidad y la gráfica de de horas estimadas versus totales se encuentra en el siguiente archivo de excel: [Velocidad](https://uniandes-my.sharepoint.com/:x:/g/personal/cx_diaz_uniandes_edu_co/EeOFyO_-ngFCqz6wy4_-7UcB3RfZfocVqLPgtnumdJLhLQ?e=F0HdAJ)
