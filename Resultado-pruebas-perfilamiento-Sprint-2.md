@@ -5,6 +5,9 @@
 ### Sin optimizar
 ### Con optimización 
 * [Video prueba Huawei otimizado Sp2](https://youtu.be/Q-irZu4HcrY)
+* Resultados:
+
 ## Galaxy A51
 ### Sin optimizar
+[Video Prueba Samsung Sin optimizar](https://youtu.be/0HJyEAqf7ao)
 ### Con optimización 
