@@ -3,12 +3,12 @@
 * Dispositivo Galaxy A51, versión de Android 10, Sistema operativo One UI 2.5, 4GB RAM. 
 ## Huawei Y9
 ### Sin optimizar
-[Video Prueba Huawei Sin optimizar Sp2](https://youtu.be/Ho9RfaGlmFY)
+* [Video Prueba Huawei Sin optimizar Sp2](https://youtu.be/Ho9RfaGlmFY)
 ### Con optimización 
 * [Video prueba Huawei otimizado Sp2](https://youtu.be/Q-irZu4HcrY)
 
 ## Galaxy A51
 ### Sin optimizar
-[Video Prueba Samsung Sin optimizar Sp2](https://youtu.be/0HJyEAqf7ao)
+* [Video Prueba Samsung Sin optimizar Sp2](https://youtu.be/0HJyEAqf7ao)
 ### Con optimización 
-[Video Prueba Samsung  optimizado Sp2](https://youtu.be/qbkTyBInOQc)
+* [Video Prueba Samsung  optimizado Sp2](https://youtu.be/qbkTyBInOQc)
