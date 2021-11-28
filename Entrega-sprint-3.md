@@ -1,6 +1,6 @@
 ## Weekly
 
-* Semana 7
+* [Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/cx_diaz_uniandes_edu_co/EQEzXiRgIWFJikjcC8ugZakBh0fw7V-33O-aVV6W3J25_g?e=s7rS6X)
 * Semana 8
 
 ## Retrospectiva
@@ -9,7 +9,7 @@
 
 ## Diseño de arquitectura
 
-* [Diseño de arquitectura]()
+* [Diseño de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/cx_diaz_uniandes_edu_co/EfuuAKtVI21PsjUqN5MKAEgBaoMK-33IuWCJPqaAQLpP_w?e=hT7LMh)
 
 ## Estrategia de pruebas
 
