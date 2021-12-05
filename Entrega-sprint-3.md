@@ -1,7 +1,7 @@
 ## Weekly
 
 * [Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/cx_diaz_uniandes_edu_co/EQEzXiRgIWFJikjcC8ugZakBh0fw7V-33O-aVV6W3J25_g?e=s7rS6X)
-* Semana 8
+* [Semana 8](https://uniandes-my.sharepoint.com/:b:/g/personal/cx_diaz_uniandes_edu_co/EQ9T42Z59X9Eml1YlsLDR8oB7s_u3mjybaCGyW0a4Fmoog?e=PZReDP)
 
 ## Retrospectiva
 
