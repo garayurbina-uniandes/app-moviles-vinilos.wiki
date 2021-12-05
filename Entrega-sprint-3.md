@@ -12,6 +12,7 @@
 * [Diseño de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/cx_diaz_uniandes_edu_co/EfuuAKtVI21PsjUqN5MKAEgBaoMK-33IuWCJPqaAQLpP_w?e=hT7LMh)
 
 ## Estrategia de pruebas
+* [Estrategia de pruebas SP3 ](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_manzo973_uniandes_edu_co/EfwrkX5_F-ZEvXBKGRbIfhIBx9HAh1sfMxUmGW70S3Uvdg?e=oQXeex)
 
 
 
