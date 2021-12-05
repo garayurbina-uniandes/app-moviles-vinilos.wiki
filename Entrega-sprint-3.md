@@ -22,3 +22,4 @@ El cálculo de velocidad y la gráfica de de horas estimadas versus totales teni
 
 ## Micro optimizaciones
 
+Micro optimizaciones hechas: [Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/cx_diaz_uniandes_edu_co/EczVVnparApOuGVpjac6cOAB4vilVU2caquYlpJbo9VjEw?e=BuLz2N)
