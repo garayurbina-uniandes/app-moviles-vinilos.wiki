@@ -14,6 +14,7 @@
 ## Estrategia de pruebas
 * [Estrategia de pruebas Sprint 3 ](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_manzo973_uniandes_edu_co/EfwrkX5_F-ZEvXBKGRbIfhIBx9HAh1sfMxUmGW70S3Uvdg?e=oQXeex)
 * [Pruebas de perfilamiento](https://github.com/garayurbina-uniandes/app-moviles-vinilos/wiki/Resultado-pruebas-perfilamiento-Sprint-3)
+* [Pruebas de accesibilidad](https://github.com/garayurbina-uniandes/app-moviles-vinilos/wiki/Prueba-de-accesibilidad)
 
 ## Calculo de velocidad
 
