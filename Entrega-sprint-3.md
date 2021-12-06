@@ -31,3 +31,15 @@ Micro optimizaciones hechas: [Documento](https://uniandes-my.sharepoint.com/:w:/
 * Implementación de LINT y con esto se hicieron micro optimizaciones lo que permitió quitar variables innecesarias, renombrar variables, quitar librerías no usadas así como imports, etc. Con esto se logra mejorar el performance de la app y evitar ANRs
 * Para el consumo de memoria se implementó el uso del caché en Coleccionistas el cual si encuentra el coleccionista deseado, trae esta información desde un archivo (cacheManager) así mismo se eliminaron variables innecesarias, asignaciones en ciclos y evitar llamadas a apis excesivas
 * Para las buenas prácticas de accesibilidad se asignaron textos alternativos en todas las imágenes de la aplicación, así mismo se tuvo en cuenta el contraste de los colores y las fuentes, se utilizó vysor para probar la traducción de texto a voz y se encontró que la traducción es bastante satisfactoria y entendible
+
+![App Vinyls 1](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Imagenes%20App/Captura%20de%20Pantalla%202021-12-05%20a%20la(s)%2010.00.30%20p.%C2%A0m..png?raw=true)
+
+![App Vinyls 2](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Imagenes%20App/Captura%20de%20Pantalla%202021-12-05%20a%20la(s)%2010.00.45%20p.%C2%A0m..png?raw=true)
+
+![App Vinyls 3](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Imagenes%20App/Captura%20de%20Pantalla%202021-12-05%20a%20la(s)%2010.01.29%20p.%C2%A0m..png?raw=true)
+
+![App Vinyls 4](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Imagenes%20App/Captura%20de%20Pantalla%202021-12-05%20a%20la(s)%2010.01.41%20p.%C2%A0m..png?raw=true)
+
+![App Vinyls 5](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Imagenes%20App/Captura%20de%20Pantalla%202021-12-05%20a%20la(s)%2010.01.47%20p.%C2%A0m..png?raw=true)
+
+![App Vinyls 6](https://github.com/garayurbina-uniandes/app-moviles-vinilos/blob/main/wiki/Imagenes%20App/Captura%20de%20Pantalla%202021-12-05%20a%20la(s)%2010.01.55%20p.%C2%A0m..png?raw=true)
